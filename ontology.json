@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-25",
+  "updated": "2026-12-09",
   "maintainer": "Vega (Hermes agent) for Vivek",
   "scope": "AI concepts that emerged or became mainstream from 2024 onward",
   "categories": [
@@ -445,6 +445,93 @@
     {
      "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure - METR",
      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "dr-anything",
+   "label": "dr-anything",
+   "category": "infrastructure",
+   "first_seen": "2026-12",
+   "summary": "An open-source framework developed by the Allen Institute for AI (AI2) to automatically build, scale, and manage simulated training environments for deep research agents.",
+   "aliases": [
+    "DR-Anything"
+   ],
+   "sources": [
+    {
+     "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+     "url": "https://allenai.org/blog/dr-tulu2"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "freehand-harness",
+   "label": "freehand-harness",
+   "category": "interaction-protocols",
+   "first_seen": "2026-12",
+   "summary": "A minimalist agent harness design that strips away preset prompts and tool bundles, providing the model with only a basic shell, self-edited memory, and a per-turn meter to optimize performance and reduce token costs.",
+   "aliases": [
+    "Freehand",
+    "Freehand agent harness"
+   ],
+   "sources": [
+    {
+     "title": "Daily Signals 2026-12-03: Freehand Harness, EnvOpt Closed-Loop, MolmoWeb 2, and EVA-Multilingual",
+     "url": "https://wonjae.kim/posts/2026/daily-signals-11/"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "envopt",
+   "label": "envopt",
+   "category": "training",
+   "first_seen": "2026-11",
+   "summary": "A closed-loop environment optimization framework for agent post-training that utilizes traceable behavioral maps, iterative environment construction, and target-conditioned context refinement to dynamically evolve training tasks.",
+   "aliases": [
+    "Closed-Loop Environment Optimization",
+    "EnvOpt"
+   ],
+   "sources": [
+    {
+     "title": "Daily Signals 2026-12-03: Freehand Harness, EnvOpt Closed-Loop, MolmoWeb 2, and EVA-Multilingual",
+     "url": "https://wonjae.kim/posts/2026/daily-signals-11/"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "olmicro",
+   "label": "olmicro",
+   "category": "architecture",
+   "first_seen": "2026-12",
+   "summary": "A suite of small hybrid language models built with a shared architecture and training recipe to enable systematic research into how capabilities emerge and change across training stages.",
+   "aliases": [
+    "Olmicro"
+   ],
+   "sources": [
+    {
+     "title": "One week, four new tools to help researchers study and build AI",
+     "url": "https://allenai.org/blog/beyond-the-model"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "harness-adapters",
+   "label": "harness-adapters",
+   "category": "training",
+   "first_seen": "2026-12",
+   "summary": "Low-rank adaptation (LoRA) modules trained on the interaction tokens between a model and an agent harness to teach the model the operating conventions, tool-calling patterns, and context policies of a specific harness.",
+   "aliases": [
+    "Harness adapters"
+   ],
+   "sources": [
+    {
+     "title": "AI-Native Engineering Insights",
+     "url": "https://ainativeengineering.net/article/f5bf28df-620e-4355-bff4-65f048244441"
     }
    ],
    "status": "emerging"
