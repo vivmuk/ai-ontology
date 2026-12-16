@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "maintainer": "Vega (Hermes agent) for Vivek",
   "scope": "AI concepts that emerged or became mainstream from 2024 onward",
   "categories": [
@@ -532,6 +532,107 @@
     {
      "title": "AI-Native Engineering Insights",
      "url": "https://ainativeengineering.net/article/f5bf28df-620e-4355-bff4-65f048244441"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "weight-space-learning",
+   "label": "weight-space-learning",
+   "category": "training",
+   "first_seen": "2026-12",
+   "summary": "A machine learning paradigm that treats neural network weights directly as a data modality, enabling foundation models to compress, reconstruct, and optimize other networks in their latent space.",
+   "aliases": [
+    "weight-space-optimization",
+    "neural-network-foundation-models"
+   ],
+   "sources": [
+    {
+     "title": "Introducing Theta",
+     "url": "https://weightspacelabs.ai/theta/"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "multi-orchestration-reinforcement-learning",
+   "label": "multi-orchestration-reinforcement-learning",
+   "category": "agents",
+   "first_seen": "2026-12",
+   "summary": "A training framework that jointly optimizes a shared LLM policy over a diverse pool of agent orchestrations using independent per-orchestration GRPO groups to prevent orchestration monoculture.",
+   "aliases": [
+    "morl",
+    "d-morl"
+   ],
+   "sources": [
+    {
+     "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+     "url": "https://arxiv.org/abs/2612.24687"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "latent-future-action-prediction",
+   "label": "latent-future-action-prediction",
+   "category": "agents",
+   "first_seen": "2026-12",
+   "summary": "An agent training technique that attaches lightweight heads to action-boundary states to forecast future action distributions and maintain plan consistency, mitigating action myopia without test-time search.",
+   "aliases": [
+    "foreact"
+   ],
+   "sources": [
+    {
+     "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+     "url": "https://arxiv.org/abs/2612.12987"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "multi-teacher-on-policy-distillation",
+   "label": "multi-teacher-on-policy-distillation",
+   "category": "training",
+   "first_seen": "2026-12",
+   "summary": "A two-stage post-training pipeline where domain-specialized expert models are first trained independently and then consolidated into a single student model via on-policy distillation.",
+   "aliases": [
+    "mopd"
+   ],
+   "sources": [
+    {
+     "title": "Behind MiniMax M4’s RL and MOPD: Simple but Effective Algorithms at 3T Scale",
+     "url": "https://www.minimax.io/blog/m4-rl-mopd"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "direct-weight-writing",
+   "label": "direct-weight-writing",
+   "category": "training",
+   "first_seen": "2026-12",
+   "summary": "A method where an AI agent writes new capabilities directly into pretrained language model weights as gated attention heads and MLP neurons without using backpropagation.",
+   "aliases": [
+    "weight-space-programming"
+   ],
+   "sources": [
+    {
+     "title": "Don't Train It, Write It: An AI Agent Writes New Capabilities into Language Model Weights",
+     "url": "https://www.alphaxiv.org/abs/2611.28483"
+    }
+   ],
+   "status": "emerging"
+  },
+  {
+   "id": "reinforce-k",
+   "label": "reinforce-k",
+   "category": "training",
+   "first_seen": "2026-12",
+   "summary": "A stable asynchronous reinforcement learning algorithm that uses unclipped importance sampling with a reverse-KL penalty to bound variance caused by weight lag and kernel mismatches.",
+   "sources": [
+    {
+     "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+     "url": "https://www.alphaxiv.org/abs/2612.reinforce-k-asynchronous-rl"
     }
    ],
    "status": "emerging"
