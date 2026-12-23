@@ -1,5 +1,5 @@
 meta:
-  updated: '2026-12-16'
+  updated: '2026-12-23'
   maintainer: Vega (Hermes agent) for Vivek
   scope: AI concepts that emerged or became mainstream from 2024 onward
   categories:
@@ -509,6 +509,83 @@ concepts:
   sources:
   - title: 'REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling'
     url: https://www.alphaxiv.org/abs/2612.reinforce-k-asynchronous-rl
+  status: emerging
+- id: population-serving
+  label: population-serving
+  category: training
+  first_seen: 2026-12
+  summary: An inference paradigm that serves a population of perturbed model weights, scores them on real
+    user traffic, and periodically merges them to enable continual learning using only inference compute.
+  aliases:
+  - continual learning from inference compute
+  sources:
+  - title: Learning Continually from Inference Compute – The Berkeley Artificial Intelligence Research
+      Blog
+    url: https://bair.berkeley.edu/blog/2026/12/21/population-serving/
+  status: emerging
+- id: corpus-first-trajectory-construction
+  label: corpus-first-trajectory-construction
+  category: training
+  first_seen: 2026-12
+  summary: A pipeline that mines natural web corpora for multi-step problem-solving records and compiles
+    them into source-grounded agent trajectories, expanding them via dependency-stretching and multi-task
+    composition operators.
+  aliases:
+  - Web2LongTraj
+  sources:
+  - title: 'Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training'
+    url: https://arxiv.org/abs/2612.29491
+  status: emerging
+- id: joint-discrete-diffusion
+  label: joint-discrete-diffusion
+  category: architecture
+  first_seen: 2026-12
+  summary: An architecture that adds a low-rank conditional random field (CRF) head to a frozen discrete
+    diffusion backbone to model the joint distribution over missing tokens, trained via a reveal-all objective
+    to enable parallel multi-token sampling.
+  aliases:
+  - JoDD
+  sources:
+  - title: Joint Discrete Diffusion
+    url: https://arxiv.org/abs/2612.29437
+  status: emerging
+- id: behavioral-operator-tables
+  label: behavioral-operator-tables
+  category: reasoning
+  first_seen: 2026-12
+  summary: A world modeling representation that casts stochastic local rules as fixed-size probability
+    tables indexed by hidden states and actions, allowing relational prior-data fitted networks to perform
+    in-context composition and analytical filtering.
+  aliases:
+  - MosaicPFN
+  sources:
+  - title: 'MosaicPFN: Behavioral Operator Tables for Agent World Modeling'
+    url: https://arxiv.org/abs/2612.28765
+  status: emerging
+- id: implicit-neural-tokenizers
+  label: implicit-neural-tokenizers
+  category: architecture
+  first_seen: 2026-12
+  summary: Neural surrogates for subword tokenizers that are trained end-to-end alongside the language
+    model using reinforcement learning from language modeling loss and compression rewards, acting as
+    a drop-in replacement for fixed tokenizers.
+  aliases:
+  - INTs
+  sources:
+  - title: Implicit Neural Tokenizers
+    url: https://arxiv.org/html/2612.26601
+  status: emerging
+- id: self-supervised-offline-rl
+  label: self-supervised-offline-rl
+  category: training
+  first_seen: 2026-12
+  summary: A training method that reframes offline agent trajectories as action-detection tasks to perform
+    on-policy reinforcement learning without requiring a live simulation environment.
+  aliases:
+  - SOLO
+  sources:
+  - title: SOLO Trains LLM Agents With Self-Supervised RL on Offline Logs
+    url: https://emergent.sh/news/solo-trains-llm-agents-offline-logs
   status: emerging
 relations:
 - from: test-time-compute-scaling
