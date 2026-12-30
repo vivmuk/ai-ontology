@@ -1,5 +1,5 @@
 meta:
-  updated: '2026-12-23'
+  updated: '2026-12-30'
   maintainer: Vega (Hermes agent) for Vivek
   scope: AI concepts that emerged or became mainstream from 2024 onward
   categories:
@@ -586,6 +586,82 @@ concepts:
   sources:
   - title: SOLO Trains LLM Agents With Self-Supervised RL on Offline Logs
     url: https://emergent.sh/news/solo-trains-llm-agents-offline-logs
+  status: emerging
+- id: looped-language-models
+  label: looped-language-models
+  category: architecture
+  first_seen: 2026-12
+  summary: An architecture that executes a shared block of layers multiple times per token to refine hidden
+    states before predicting the next token, allowing a single checkpoint to scale accuracy with inference
+    compute.
+  aliases:
+  - recurrent-layer-looping
+  sources:
+  - title: 'Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA Nemotron'
+    url: https://research.nvidia.com/labs/nemotron/dory2.0/
+  status: emerging
+- id: reward-gated-agentic-rl
+  label: reward-gated-agentic-rl
+  category: training
+  first_seen: 2026-12
+  summary: An on-policy reinforcement learning framework for diffusion language models in multi-turn agentic
+    environments that uses validity-based reward gating to penalize invalid actions and tool calls.
+  aliases:
+  - reward-gated-rl-for-dllms
+  sources:
+  - title: 'd3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation'
+    url: https://arxiv.org/abs/2612.44293
+  status: emerging
+- id: hybrid-target-speculative-decoding
+  label: hybrid-target-speculative-decoding
+  category: architecture
+  first_seen: 2026-12
+  summary: A speculative decoding method designed for hybrid architectures (interleaving gated linear
+    attention and full attention) that reads both the target's recurrent state and hidden states to draft
+    tokens.
+  aliases:
+  - drafting-from-activations-and-state-of-hybrids
+  - DASH
+  sources:
+  - title: 'DASH: Drafting from Activations and State of Hybrids'
+    url: https://arxiv.org/abs/2612.38234
+  status: emerging
+- id: self-decision-distillation
+  label: self-decision-distillation
+  category: training
+  first_seen: 2026-12
+  summary: A training method that distills an LLM's multi-step autoregressive reasoning into a single-pass,
+    non-autoregressive decision model using a lightweight scoring head and auxiliary option-conditioned
+    next-token prediction.
+  aliases:
+  - SDD
+  sources:
+  - title: 'Self Decision Distillation: From Token Prediction to Jev-Like Typed Decision Making'
+    url: https://arxiv.org/abs/2612.41022
+  status: emerging
+- id: intrinsic-adaptive-commitment
+  label: intrinsic-adaptive-commitment
+  category: reasoning
+  first_seen: 2026-12
+  summary: A decoding strategy for continuous diffusion language models that dynamically decides how many
+    leading tokens to commit based on confidence scores along the denoising trajectory.
+  aliases:
+  - IAC
+  sources:
+  - title: Continuous Diffusion Language Models Can Beat GPTs on Intelligence Tasks
+    url: https://arxiv.org/abs/2612.40371
+  status: emerging
+- id: dual-branch-streaming-protocol
+  label: dual-branch-streaming-protocol
+  category: interaction-protocols
+  first_seen: 2026-12
+  summary: An interaction protocol for full-duplex streaming that separates real-time turn decisions from
+    continuous generation using a decision branch to monitor inputs and an output branch to decode replies.
+  aliases:
+  - dual-branch-protocol
+  sources:
+  - title: 'Tango-Realtime: Adapting Turn-Based Models to Full-Duplex Streaming Interaction'
+    url: https://arxiv.org/abs/2612.40543
   status: emerging
 relations:
 - from: test-time-compute-scaling
